@@ -1,0 +1,9 @@
+# never commit keys
+deploy/secrets/
+deploy/server/prod.log
+deploy/server/node_modules/
+deploy/node_modules/
+bounties/krimskrams_token.json
+report/shots/
+*.log
+node_modules/
